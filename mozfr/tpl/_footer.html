@@ -1,0 +1,68 @@
+<tpl:Block name="_footer-before"></tpl:Block>
+<tpl:Block name="_footer-content">
+  <footer class="footer" id="footer">
+    <!-- # Same links as www.mozfr.org (source/cecil.yml in mozfr/www) -->
+    <div class="footer-links">
+      <a class="mozfrtext" href="https://mozfr.org/" title="Communauté francophone de Mozilla">moz<span>fr</span></a>
+      <div>
+        <h2>Communication</h2>
+        <ul>
+          <li><a href="https://blog.mozfr.org">Blog principal</a></li>
+          <li><a href="https://tech.mozfr.org">Blog technique</a></li>
+          <li><a href="https://notreinternet.mozfr.org">Mozilla et la vie publique</a></li>
+          <li><a href="https://planete.mozfr.org">Planète Mozilla francophone</a></li>
+          <li><a href="https://twitter.com/Mozilla_fr">Suivez-nous sur Twitter</a></li>
+          <li><a href="https://mamot.fr/@Mozilla">Suivez-nous sur Mastodon</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Logiciels</h2>
+        <ul>
+          <li><a href="https://www.mozilla.org/fr/firefox/new?from=mozfr">Firefox</a></li>
+          <li><a href="https://www.mozilla.org/fr/firefox/channel/desktop/?from=mozfr">Préversions de Firefox</a></li>
+          <li><a href="https://play.google.com/store/apps/details?id=org.mozilla.fenix&amp;gl=FR">Firefox pour Android</a></li>
+          <li><a href="https://monitor.firefox.com/">Firefox Monitor</a></li>
+          <li><a href="https://www.thunderbird.net/fr/">Thunderbird</a></li>
+          <li><a href="https://play.google.com/store/apps/details?id=net.thunderbird.android&amp;gl=FR">Thunderbird pour Android</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>À propos</h2>
+        <ul>
+          <li><a href="https://mozfr.org/manifesto/">Le manifeste de Mozilla</a></li>
+          <li><a href="https://mozfr.org/participer/">Participer</a></li>
+          <li><a href="https://github.com/mozfr/besogne/wiki/Traduction">Traduire</a></li>
+          <li><a href="https://forums.mozfr.org">Forums et assistance</a></li>
+          <li><a href="https://github.com/mozfr/besogne/wiki/">Wiki d'équipe</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-credits">
+      <tpl:Block name="_footer-blogcustom">
+        <tpl:IfWidgets type="custom">
+          <div class="widgets footer__widgets" id="blogcustom">
+            {{tpl:Widgets type="custom"}}
+          </div>
+        </tpl:IfWidgets>
+      </tpl:Block>
+      <tpl:Block name="_footer-behavior-inside">
+        {{tpl:SysBehavior behavior="publicInsideFooter"}}
+      </tpl:Block>
+      <p>{{tpl:BlogCopyrightNotice encode_html="1"}}</p>
+      <p>Ce site est maintenu par des bénévoles et n’est pas un site officiel de la <a href="https://www.mozilla.org/fr/">fondation Mozilla</a>.</p>
+      <p>Les sites mozfr sont hébergés gracieusement par <a href="https://gandi.net">Gandi</a>. <b>Merci&nbsp;!</b><img src="{{tpl:BlogThemeURL}}/img/propulse_par_gandi.svg" class="gandi" alt=""></p>
+      <tpl:Block name="_footer-engine">
+        <p class="poweredby">{{tpl:SysPoweredBy}}</p>
+      </tpl:Block>
+      <p><a href="#prelude">{{tpl:lang Page top}}</a></p>
+    </div>
+  </footer>
+  <tpl:Block name="_footer-behavior">
+    {{tpl:SysBehavior behavior="publicFooterContent"}}
+  </tpl:Block>
+  <tpl:Block name="_footer-user-footer">
+    {{tpl:include src="user_footer.html"}}
+  </tpl:Block>
+</tpl:Block>
+<tpl:Block name="_footer-after"></tpl:Block>

@@ -1,0 +1,41 @@
+<tpl:Block name="_top-before"></tpl:Block>
+<tpl:Block name="_top-content">
+  <ul class="skip-links" id="prelude">
+    <li><a href="#main">{{tpl:lang To content}}</a></li>
+    <li><a href="#sidebar">{{tpl:lang To menu}}</a></li>
+    <li><a href="#search">{{tpl:lang To search}}</a></li>
+  </ul>
+
+  <!-- # Bar shared with www.mozfr.org -->
+  <div class="site-bar">
+    <a class="mozfrtext" href="https://mozfr.org/" title="Communauté francophone de Mozilla">moz<span>fr</span></a>
+    <nav class="site-nav" aria-label="Sites mozfr">
+      <ul>
+        <li><a href="https://blog.mozfr.org/">Nouvelles</a></li>
+        <li><a href="https://forums.mozfr.org/">Forums</a></li>
+        <li><a href="https://planete.mozfr.org/">Planète</a></li>
+        <li><a href="https://mozfr.org/participer/">Participer</a></li>
+        <li><a href="https://mozfr.org/manifesto/">À propos</a></li>
+      </ul>
+    </nav>
+    <a class="getfirefox" href="https://www.mozilla.org/fr/firefox/download/thanks/?source=mozfr">Télécharger Firefox</a>
+  </div>
+
+  <!-- # This blog -->
+  <header class="banner">
+    <tpl:Block name="_top-banner-title">
+      <h1 class="site-title"><a href="{{tpl:BlogURL}}">{{tpl:BlogName encode_html="1"}}</a></h1>
+    </tpl:Block>
+    <tpl:Block name="_top-banner-baseline">
+      <p class="site-baseline">{{tpl:BlogDescription remove_html="1"}}</p>
+    </tpl:Block>
+    <tpl:Block name="_top-behavior">
+      <!-- # --BEHAVIOR-- publicTopAfterContent -->
+      {{tpl:SysBehavior behavior="publicTopAfterContent"}}
+    </tpl:Block>
+    <tpl:Block name="_top-menu">
+      {{tpl:SimpleMenu class="blog-nav"}}
+    </tpl:Block>
+  </header>
+</tpl:Block>
+<tpl:Block name="_top-after"></tpl:Block>
