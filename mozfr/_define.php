@@ -8,7 +8,7 @@ if (isset($this) && is_object($this) && method_exists($this, 'registerModule') &
         'MozFR',                        // Name
         'Thème des blogs de mozfr.org', // Description
         'MozFR',                        // Author
-        '1.0',                          // Version
+        '1.1',                          // Version
         [                               // Properties
             'type'   => 'theme',
             'tplset' => 'dotty',
