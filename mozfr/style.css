@@ -198,7 +198,7 @@ p, li {
   align-items: center;
   justify-content: space-between;
   gap: .75rem 1.5rem;
-  padding: .75rem max(1.5rem, calc((100% - 78rem) / 2 + 1.5rem));
+  padding: .75rem max(1.5rem, calc((100% - 1100px) / 2));
   background: color-mix(in srgb, var(--bg) 80%, transparent);
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
@@ -294,7 +294,7 @@ p, li {
 .banner,
 .wrapper {
   width: 100%;
-  max-width: 78rem;
+  max-width: 1100px;
   margin: 0 auto;
   padding-inline: 1.5rem;
 }
@@ -975,17 +975,19 @@ button.submit:hover {
   .site-nav {
     order: 3;
     flex: 0 0 100%;
+    min-width: 0;
   }
 
   .site-nav ul {
     flex-wrap: nowrap;
     justify-content: space-between;
     gap: 0;
+    overflow-x: auto;
   }
 
   .site-nav a {
-    padding: .3rem .3rem;
-    font-size: .8rem;
+    padding: .3rem .5rem;
+    font-size: .85rem;
     white-space: nowrap;
   }
 
