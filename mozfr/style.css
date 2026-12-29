@@ -25,17 +25,33 @@
 @font-face {
   font-family: "Inter";
   font-style: normal;
-  font-weight: 600 700;
+  font-weight: 600;
   font-display: swap;
   src: url("?tf=/fonts/Inter-SemiBold.woff2") format("woff2");
 }
 
 @font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("?tf=/fonts/Inter-Bold.woff2") format("woff2");
+}
+
+@font-face {
   font-family: "Zilla Slab";
   font-style: normal;
-  font-weight: 400 700;
+  font-weight: 400;
   font-display: swap;
   src: url("?tf=/fonts/ZillaSlab-Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Zilla Slab";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("?tf=/fonts/ZillaSlab-Bold.woff2") format("woff2");
 }
 
 /* Palette (same values as www.mozfr.org)
@@ -212,7 +228,8 @@ p, li {
   background: #15111f;
   font-family: var(--font-title);
   font-size: 1.6rem;
-  font-weight: 700;
+  /* Logo kept in Regular; content headings use the real 700 face. */
+  font-weight: 400;
   line-height: 1.5;
   border-radius: 6px 6px 0 0;
   border-bottom: 4px solid;
